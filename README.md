@@ -94,7 +94,6 @@ Job hunting gets messy fast — spreadsheets, sticky notes, and inbox searches a
 | AI | Google Gemini API |
 | Queue | Database driver + Supervisor-managed worker |
 | Testing | Pest |
-| Deployment | Ubuntu VPS — nginx + PHP-FPM + MySQL + Supervisor |
 
 ---
 
@@ -110,5 +109,5 @@ A few decisions worth calling out:
 ---
 
 <p align="center">
-  Built by <a href="https://github.com/swanjwich">Hannah Tano</a>
+  Built by <a href="https://github.com/swanjwich">Hannah Grace Tano</a>
 </p>
